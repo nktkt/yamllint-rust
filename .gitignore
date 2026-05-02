@@ -5,3 +5,4 @@ __pycache__
 /yamllint.egg-info
 /build
 /.eggs
+/target

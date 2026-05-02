@@ -1,0 +1,16 @@
+[package]
+name = "yamllint"
+version = "1.38.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "A linter for YAML files."
+
+[[bin]]
+name = "yamllint"
+path = "src/main.rs"
+
+[dependencies]
+globset = "0.4.18"
+regex = "1.12.2"
+walkdir = "2.5.0"
+yaml-rust2 = "0.8.1"
